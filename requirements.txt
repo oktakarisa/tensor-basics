@@ -1,0 +1,17 @@
+# TensorFlow Assignment Requirements
+# Python 3.6+ recommended
+
+# Core dependencies
+tensorflow>=1.14.0,<2.0.0
+numpy>=1.16.0
+pandas>=0.24.0
+scikit-learn>=0.21.0
+matplotlib>=3.0.0
+
+# Optional: For GPU support
+# tensorflow-gpu>=1.14.0,<2.0.0
+
+# Jupyter notebook support (optional)
+jupyter>=1.0.0
+ipykernel>=5.1.0
+

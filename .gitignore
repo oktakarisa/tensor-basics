@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.project
+.pydevproject
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# TensorFlow
+checkpoint*
+*.ckpt
+
+# Data files that are too large for git
+*.pkl
+*.h5
+*.pb
+*.joblib
+
+# Exclude test files
+test_plot.png
+test_*.png
+temp_*.png
+
+# Logs
+*.log
+logs/
+
+# Machine learning artifacts
+model/
+models/
+saved_models/
+checkpoints/
+tensorboard_logs/
